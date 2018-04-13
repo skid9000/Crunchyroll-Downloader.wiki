@@ -23,4 +23,4 @@ Fourth, Build the project in release mode
 ![step1](https://puush.tuto-craft.com/100t4o.png)
 ![step2](https://puush.tuto-craft.com/0A2U56.png)
 
-Finally, run the program from <path-to-repo>\Crunchyroll-Downloader\bin\Release\Crunchyroll-Downloader.exe
+Finally, run the program from `<path-to-repo>\Crunchyroll-Downloader\bin\Release\Crunchyroll-Downloader.exe`
