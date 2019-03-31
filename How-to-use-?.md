@@ -2,7 +2,7 @@
 
 Depend if you want to compile the program yourself or not.
 
-But in any cases you need to install [.NET FrameWork 4.7.1](https://www.microsoft.com/en-US/download/details.aspx?id=56116) and [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-US/download/details.aspx?id=5555).
+But in any cases you need to install [.NET FrameWork 4.7.2](http://go.microsoft.com/fwlink/?linkid=863265) and [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-US/download/details.aspx?id=5555).
 
 ## I don't want to build it
 
